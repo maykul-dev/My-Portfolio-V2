@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michael Jebulan | Portfolio</title>
+     <title>Michael Jebulan | Portfolio</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header>
+   <h1><span id="typed-name"></span><span class="cursor">|</span></h1>
+    <p> Welcome to my Porfolio </p>
+    <img src="profile.jpg" alt="Michael Jebulan" id="profile-pic">
+    <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a> 
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certs</a> 
+    <a href="#contact">Contact</a>
+</nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a 4th-year IT student passionate about hardware, electronics. I am currently bridging the gap between hardware and software by learning Cyber Security to become pentester.
+    </p>
+    <div style="margin-top: 25px;">
+        <a href="resume.pdf" download class="btn-resume">
+            <i class="fas fa-file-pdf"></i> Download CV
+        </a>
+    </div>
+  </section>
+
+
+  <section id="education">
+    <h2>Education</h2>
+    
+    <div class="edu-card">
+        <div class="edu-icon">🎓</div>
+        <div class="edu-content">
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p class="school">Computer Communication Development Institute</p> <p class="year">2022 - Present</p>
+            <ul>
+                <li>Capstone: Ordering System</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="edu-card">
+        <div class="edu-icon">🏫</div>
+        <div class="edu-content">
+            <h3>Senior High School</h3>
+            <p class="school">Sorsogon National High School</p>
+            <p class="year">2020 - 2022</p>
+            <p class="details">TVL Strand (EPAS)</p>
+        </div>
+    </div>
+
+</section>
+
+ <section id="skills">
+    <h2>Technical Skills</h2>
+    
+    <div class="skills-container">
+        
+        <div class="skill-category">
+            <h3>Programming & Web</h3>
+            <ul class="skill-tags">
+                <li><i class="fa-brands fa-python"></i> Python</li>
+                <li><i class="fa-solid fa-code"></i> C++</li>
+                <li><i class="fa-brands fa-js"></i> JavaScript</li>
+                <li><i class="fa-brands fa-html5"></i> HTML & CSS</li>
+            </ul>
+
+        </div>
+        <div class="skill-category">
+            <h3>Hardware & Tools</h3>
+            <ul class="skill-tags">
+                <li><i class="fa-solid fa-microchip"></i> Arduino</li>
+            </ul>
+        </div>
+
+    </div>
+<section id="certifications">
+    <h2>Certifications</h2>
+    
+    <div class="cert-carousel">
+        
+        <div class="cert-card" onclick="openCertModal('Python Essential.JPG', 'Python Essentials. pdf', 'Completed comprehensive training on Python programming fundamentals, data structures, and algorithms.', 'Python.pdf')">
+            <img src="Python Essential.JPG" alt="Python Certificate" class="cert-thumb">
+            <div class="cert-info">
+                <h3>Python Essentials</h3>
+                <p>Cisco Networking Academy</p>
+            </div>
+        </div>
+
+        <div class="cert-card" onclick="openCertModal('Cyber Sec.JPG', 'Introduction to Cybersecurity', 'Learned the fundamentals of network security, threat mitigation, and ethical hacking principles.', 'Cyber.pdf')">
+            <img src="Cyber Sec.JPG" alt="Cyber Security Certificate" class="cert-thumb">
+            <div class="cert-info">
+                <h3>Introduction to Cybersec</h3>
+                <p>Cisco Networking Academy</p>
+            </div>
+        </div>
+
+        <div class="cert-card" onclick="openCertModal('C++ Essential.JPG', 'C++ Essentials 1', 'Mastered foundational C++ programming concepts, object-oriented principles, and memory management.', 'C++Essentials.pdf')">
+            <img src="C++ Essential.JPG" alt="C++ Certificate" class="cert-thumb">
+            <div class="cert-info">
+                <h3>C++ Essentials 1</h3>
+                <p>Cisco Networking Academy</p>
+            </div>
+        </div>
+
+        <div class="cert-card" onclick="openCertModal('Ethical hacker.JPG', 'Ethical Hacker', 'Explored offensive security concepts, vulnerability assessment, and penetration testing methodologies.', 'Ethical.pdf')">
+            <img src="Ethical hacker.JPG" alt="Ethical Hacker Certificate" class="cert-thumb">
+            <div class="cert-info">
+                <h3>Ethical Hacker</h3>
+                <p>Cisco Networking Academy</p>
+            </div>
+        </div> 
+
+        <div class="cert-card" onclick="openCertModal('JavaScript 1.JPG', 'JavaScript 1', 'Developed core skills in dynamic web development, DOM manipulation, and interactive web logic.', 'Java Script 1.pdf')">
+            <img src="JavaScript 1.JPG" alt="JavaScript 1 Certificate" class="cert-thumb">
+            <div class="cert-info">
+                <h3>JavaScript 1</h3>
+                <p>Cisco Networking Academy</p>
+            </div>
+        </div>
+
+        <div class="cert-card" onclick="openCertModal('Python 2.JPG', 'Python 2 Certificate', 'Advanced Python programming, including complex data structures, modules, and application building.', 'Python 2.pdf')">
+            <img src="Python 2.JPG" alt="Python 2 Certificate" class="cert-thumb">
+            <div class="cert-info">
+                <h3>Python 2 Certificate</h3>
+                <p>Cisco Networking Academy</p>
+            </div>
+        </div> 
+
+        <div class="cert-card" onclick="openCertModal('Java Script 2.JPG', 'JavaScript 2', 'Advanced JavaScript concepts including asynchronous programming, API integration, object-oriented principles, and complex DOM manipulation.', 'Java Script 2.pdf')">
+            <img src="Java Script 2.JPG" alt="JavaScript 2 Certificate" class="cert-thumb">
+            <div class="cert-info">
+                <h3>JavaScript 2</h3>
+                <p>Cisco Networking Academy</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    
+    <div class="filter-buttons" style="margin-bottom: 20px;">
+        <button onclick="filterProjects('all')">Show All</button>
+        <button onclick="filterProjects('hardware')">Hardware 🔌</button>
+        <button onclick="filterProjects('web')">Web Dev 💻</button>
+    </div>
+
+    <div class="project-grid">
+        <div class="project" data-category="hardware">
+          <h3>Arduino LED Control</h3>
+          <p>Controlled LEDs using buttons and Arduino Uno.</p>
+        </div>
+
+        <div class="project" data-category="hardware">
+          <h3>Potentiometer Dimmer</h3>
+          <p>My friend needed an Arduino Project, so I built this custom solution.</p>
+        </div>
+
+        <div class="project" data-category="web">
+            <h3>Personal Portfolio</h3>
+            <p>Responsive portfolio site built with HTML5, CSS3, and JavaScript.</p>
+        </div>
+
+        <div class="project" data-category="web">
+            <h3>Clinic Booking System</h3>
+            <p>A web application for booking appointments, built for my final exam.</p>
+        </div>
+    </div>
+</section>
+
+ <section id="contact">
+    <h2>Contact Me</h2>
+    <p style="text-align: center; margin-bottom: 30px;">
+        Feel free to reach out for collaborations or just a friendly hello!
+    </p>
+
+    <div class="social-links">
+        
+        <a href="mailto:jebulanm86@gmail.com" class="social-btn email" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+        </a>
+
+        <a href="https://github.com/maykul-dev" target="_blank" class="social-btn github" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+        </a>
+
+        <a href="https://web.facebook.com/ike.Jeb" target="_blank" class="social-btn facebook" aria-label="Facebook">
+            <i class="fab fa-facebook"></i>
+        </a>
+
+    </div>
+
+    <div style="text-align: center; margin-top: 30px;">
+      <button id="hello-btn">Say Hello</button>
+    </div>
+</section>
+<div id="certModal" class="modal">
+    <span class="close-modal" onclick="closeCertModal()">&times;</span>
+    
+    <div class="modal-card">
+        <img id="certImage" class="modal-img" alt="Certificate">
+        <div class="modal-text">
+            <h3 id="certTitle">Certificate Title</h3>
+            <p id="certDesc">Description goes here.</p>
+            <button id="certPdfLink" class="view-btn" style="margin-top: 15px; display: inline-block; border: none;">
+           📄 View Full PDF
+</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+<script src="script.js"></script>
+</div>
+    
+</body>
+</html>
